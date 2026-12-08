@@ -9,4 +9,5 @@ Report a security problem in private. Do not open a public issue for it.
 In the report, do not include a secret, a token or a path that shows private
 information. If the problem exposes a secret, tell us. We will revoke it.
 
-We reply in the report. Fixes go to `main` and to the next release.
+We reply in the advisory for your report. Fixes go to `main` and to the next
+release.
