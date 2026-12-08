@@ -1,7 +1,3 @@
-# LGMR Dev
-
-Software and developer tools.
-
 - [sentinel](https://github.com/lgmr-dev/sentinel): engineering rules that load
   into each AI coding CLI.
 - [dotfiles](https://github.com/lgmr-dev/dotfiles): one installer for a shared
