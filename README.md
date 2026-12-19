@@ -15,6 +15,8 @@ Secret scanning and push protection are on. When a workflow runs on each pull
 request to `main` and passes on one, require its checks.
 
 This README does not prove the live settings.
-`gh api repos/lgmr-dev/.github/rules/branches/main` reads the protection, and
+`gh api repos/lgmr-dev/.github/rules/branches/main` reads the protection.
+`gh api repos/lgmr-dev/.github/rulesets/<ruleset_id> --jq .bypass_actors` reads
+the bypass list, with the `ruleset_id` that the first command returns.
 `gh api repos/lgmr-dev/.github --jq .security_and_analysis` reads secret
 scanning and push protection.
