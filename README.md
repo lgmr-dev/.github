@@ -18,5 +18,7 @@ This README does not prove the live settings.
 `gh api repos/lgmr-dev/.github/rules/branches/main` reads the protection.
 `gh api repos/lgmr-dev/.github/rulesets/<ruleset_id> --jq .bypass_actors` reads
 the bypass list, with the `ruleset_id` that the first command returns.
+GitHub returns the list only to an account that can edit the ruleset, and `[]`
+shows no bypass.
 `gh api repos/lgmr-dev/.github --jq .security_and_analysis` reads secret
 scanning and push protection.
